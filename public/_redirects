@@ -1,0 +1,2 @@
+/blog  https://www.protagonist-ryugaku.com/blog  301
+/blog/* https://www.protagonist-ryugaku.com/blog/:splat 301
